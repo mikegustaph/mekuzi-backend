@@ -1,0 +1,3 @@
+# Laravel uses a separate PHP 8.5 server on this XAMPP installation.
+# Block Apache from serving the application source and local configuration.
+Require all denied
